@@ -1,0 +1,2 @@
+#define ARC_BYTES73 130449048u
+#define ARC_VOICES73 355u
