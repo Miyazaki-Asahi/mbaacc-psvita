@@ -1,0 +1,30 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+*.sha256 text eol=lf
+*.png binary
+*.jpg binary
+*.mp4 binary
+# Keep the original line endings used by the Vita build scripts.
+port/src/** -text
+port/tools/*.py -text
+port/third_party/** -text
+
+# C headers and include files.
+port/src/*.h linguist-language=C
+port/src/*.inc linguist-language=C
+port/third_party/** linguist-vendored
+
+# Translated functions and generated resource tables.
+port/src/funcs_[0-9].c linguist-generated
+port/src/*data*.inc linguist-generated
+port/src/arcglyph74.inc linguist-generated
+port/src/storyglyph46.inc linguist-generated
+port/src/info_text.inc linguist-generated
+port/src/gallerytext82.inc linguist-generated
+port/src/verbfont87.inc linguist-generated
+port/src/ui84.inc linguist-generated
+port/src/staff122.inc linguist-generated
+port/src/storyboard49.inc linguist-generated
+port/src/sabervoice63_text.inc linguist-generated
+port/src/winwords84.inc linguist-generated
+port/src/winzh85.inc linguist-generated
